@@ -35,7 +35,7 @@ export const ModelValidationModal: React.FC<ModelValidationModalProps> = ({
 
   useEffect(() => {
     if (isOpen) {
-      fetch('http://localhost:8000/api/model/metrics')
+      fetch('fetch(`${import.meta.env.VITE_API_URL || 'http://localhost:8000/api'}/model/metrics`)')
         .then((res) => (res.ok ? res.json() : null))
         .then((data) => {
           if (data) {
