@@ -307,8 +307,10 @@ export const ModelValidationModal: React.FC<ModelValidationModalProps> = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 download="real_nwp_era5_events_sample.csv"
+                 className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-neutral-900 text-xs text-neutral-700 hover:text-neutral-900 transition-colors bg-white shadow-sm"
                 >
-                Download Dataset
+                  <Download className="h-3.5 w-3.5" />
+                  <span>Download Real Event Sample (.CSV)</span>
                 </motion.a>
                 <motion.button
                   whileHover={{ scale: 1.02 }}
