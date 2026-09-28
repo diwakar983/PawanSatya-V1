@@ -303,7 +303,7 @@ export const ModelValidationModal: React.FC<ModelValidationModalProps> = ({
               <div className="flex items-center space-x-2">
                 <motion.a
                 whileTap={{ scale: 0.98 }}
-                href={`${import.meta.env.VITE_API_URL || 'http://localhost:8000'}/api/model/dataset-sample`}
+                href={`${import.meta.env.VITE_API_URL || 'http://localhost:8000'}/model/dataset-sample`}
                 target="_blank"
                 rel="noopener noreferrer"
                 download="real_nwp_era5_events_sample.csv"
