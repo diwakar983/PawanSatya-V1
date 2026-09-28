@@ -302,12 +302,11 @@ export const ModelValidationModal: React.FC<ModelValidationModalProps> = ({
 
               <div className="flex items-center space-x-2">
                 <motion.a
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  href={${import.meta.env.VITE_API_URL || 'http://localhost:8000'}/api/model/dataset-sample}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  download="real_nwp_era5_events_sample.csv"
+                 whileTap={{ scale: 0.98 }}
+                 href={`${import.meta.env.VITE_API_URL || 'http://localhost:8000'}/api/model/dataset-sample`}
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 download="real_nwp_era5_events_sample.csv"
                   className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border border-neutral-200 hover:border-neutral-900 text-xs text-neutral-700 hover:text-neutral-900 transition-colors bg-white shadow-sm"
                 >
                   <Download className="h-3.5 w-3.5" />
